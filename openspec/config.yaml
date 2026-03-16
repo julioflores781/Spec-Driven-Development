@@ -1,0 +1,42 @@
+schema: spec-driven
+
+context: |
+  # {{PROJECT_NAME}}
+
+  ## Tech Stack
+  # <!-- CUSTOMIZE: List your tech stack -->
+  # - Framework + version
+  # - Language + version
+  # - Database + ORM
+  # - Auth method
+  # - Cloud services
+  # - Testing framework
+
+  ## Architecture
+  # <!-- CUSTOMIZE: Describe your architecture -->
+  # API type, routing, ports
+  # Module/component structure
+  # Key patterns
+
+  ## Conventions
+  # <!-- CUSTOMIZE: Your project's conventions -->
+  # - Language: English code | Spanish tickets
+  # - Files: kebab-case
+  # - Classes: PascalCase
+
+rules:
+  proposal:
+    - Reference existing patterns before proposing new ones
+    - Include "Files to modify" section
+    - Include "Non-goals" section
+    - One feature or fix per proposal
+  tasks:
+    - Chunks completable in a single session
+    - Specify exact files per task
+    - Include test tasks for user-facing changes
+    - Reference existing components before creating new ones
+  delta-spec:
+    - Document new patterns introduced
+    - Note changes to existing conventions
+    - Requirements MUST use SHALL or MUST keywords
+    - Each requirement MUST include at least one Scenario block

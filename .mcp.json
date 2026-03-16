@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sdd-pipeline": {
+      "command": "node",
+      "args": [".ai-internal/mcp-server/dist/index.js"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "state": "IDLE",
+  "change": null,
+  "activeTicket": null,
+  "tickets": [],
+  "featureBranch": null,
+  "screenshotCaptured": false,
+  "mergeRecord": null,
+  "awaitingVerification": false,
+  "sprintValidated": false,
+  "evidenceFilePath": null,
+  "log": []
+}
